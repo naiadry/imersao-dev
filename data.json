@@ -1,0 +1,398 @@
+[
+  {
+    "nome": "O Poderoso Chefão",
+    "imagem": "https://www.cafecomfilme.com.br/media/k2/items/cache/a12228b73ec867e8092bb529c347c8be_XL.jpg?t=20170421_204932",
+    "descricao": "Filme clássico de família mafiosa.",
+    "genero": "Drama",
+    "data_criacao": 1972,
+    "diretor": "Francis Ford Coppola",
+    "link_oficial": "https://play.mercadolivre.com.br/assistir/o-poderoso-chefao/dd9be68726e849c29c1c1158250d3d2f?origin=mplay_share_content&language=BR",
+    "tags": [
+      "drama",
+      "clássico",
+      "máfia",
+      "filme"
+    ]
+  },
+  {
+    "nome": "Tubarão",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjI5MDU5NmQtYmZhYi00YzRmLWJmNWQtNzNkMDM3YmExYmEzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "descricao": "Terror clássico de ataque de tubarão.",
+    "genero": "Ação",
+    "data_criacao": 1975,
+    "diretor": "Steven Spielberg",
+    "link_oficial": "https://assistir.biz/filme/tubarao",
+    "tags": [
+      "ação",
+      "terror",
+      "clássico",
+      "filme"
+    ]
+  },
+  {
+    "nome": "Pulp Fiction: Tempo de Violência",
+    "imagem": "https://montink.s3.amazonaws.com/mockups/168011/Branco_1412476.png",
+    "descricao": "As vidas de dois assassinos da máfia, um boxeador, a esposa de um gângster e um par de bandidos se entrelaçam em quatro contos de violência e redenção.",
+    "genero": "Crime",
+    "data_criacao": 1994,
+    "diretor": "Quentin Tarantino",
+    "link_oficial": "https://www.primevideo.com/dp/amzn1.dv.gti.a7a8f2b0-b42c-4b36-88b1-a7e4053a4bca",
+    "tags": [
+      "crime",
+      "drama",
+      "ação",
+      "clássico",
+      "filme"
+    ]
+  },
+  {
+    "nome": "O Senhor dos Anéis: A Sociedade do Anel",
+    "imagem": "https://th.bing.com/th/id/R.cdf6b1cea40f0f6b97dd75673a9dc3f2?rik=r6E4sJ12Oz%2bBBA&riu=http%3a%2f%2fbr.web.img3.acsta.net%2fmedias%2fnmedia%2f18%2f92%2f91%2f32%2f20224832.jpg&ehk=RUj44Sh2FpGHLd0Hxh9fmLNrCU1kn%2bf0AxWDyl7Ljl4%3d&risl=&pid=ImgRaw&r=0",
+    "descricao": "Um jovem hobbit, Frodo Bolseiro, herda um anel mágico e embarca em uma perigosa jornada para destruí-lo e salvar a Terra-média da escuridão.",
+    "genero": "Fantasia",
+    "data_criacao": 2001,
+    "diretor": "Peter Jackson",
+    "link_oficial": "https://www.max.com/br/pt/movies/o-senhor-dos-aneis-a-sociedade-do-anel/01e336a6-88c3-4248-bb13-5e9555633b49",
+    "tags": [
+      "fantasia",
+      "aventura",
+      "ação",
+      "clássico",
+      "filme"
+    ]
+  },
+  {
+    "nome": "Matrix",
+    "imagem": "https://i.pinimg.com/736x/6f/e4/17/6fe417a117cd47a837cb4bb19ac03169.jpg",
+    "descricao": "Um hacker descobre que o mundo em que vive é uma simulação de computador e se junta a uma rebelião para libertar a humanidade.",
+    "genero": "Ficção Científica",
+    "data_criacao": 1999,
+    "diretor": "Lana Wachowski, Lilly Wachowski",
+    "link_oficial": "https://www.max.com/br/pt/movies/matrix/543839de-1331-4541-a5e7-e562335c750c",
+    "tags": [
+      "ficção científica",
+      "ação",
+      "clássico",
+      "filme"
+    ]
+  },
+  {
+    "nome": "Forrest Gump: O Contador de Histórias",
+    "imagem": "https://th.bing.com/th/id/R.f97608f08a016f4864e8e2a97a84fae4?rik=%2fQrgeFzs0NSI1Q&pid=ImgRaw&r=0",
+    "descricao": "A história dos Estados Unidos através dos olhos de um homem com baixo QI, cujos desejos simples o levam a eventos históricos extraordinários.",
+    "genero": "Drama",
+    "data_criacao": 1994,
+    "diretor": "Robert Zemeckis",
+    "link_oficial": "https://www.primevideo.com/dp/amzn1.dv.gti.48b8f2b0-b42c-4b36-88b1-a7e4053a4bca",
+    "tags": [
+      "drama",
+      "família",
+      "história",
+      "filme"
+    ]
+  },
+  {
+    "nome": "Casablanca",
+    "imagem": "https://br.web.img3.acsta.net/r_1280_720/medias/nmedia/18/91/00/67/20124690.jpg",
+    "descricao": "Um expatriado americano em Marrocos durante a Segunda Guerra Mundial precisa escolher entre seu amor e ajudar o marido dela, um líder da Resistência, a fugir da cidade.",
+    "data_criacao": "1942",
+    "link": "https://streamclassic.com/casablanca",
+    "tags": [
+      "drama",
+      "romance",
+      "história"
+    ]
+  },
+  {
+    "nome": "Cidadão Kane",
+    "imagem": "https://tse1.mm.bing.net/th/id/OIP.LIxGhVh3cjIZxij-KXf2jAHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descricao": "Após a morte de um magnata da mídia, um grupo de repórteres tenta descobrir o significado de sua última palavra, 'Rosebud'.",
+    "data_criacao": "1941",
+    "link": "https://streamoldhollywood.com/cidadaokane",
+    "tags": [
+      "drama",
+      "suspense",
+      "mistério"
+    ]
+  },
+  {
+    "nome": "2001: Uma Odisseia no Espaço",
+    "imagem": "https://m.media-amazon.com/images/S/pv-target-images/1e241d02d44a08f34d4e5480b652396a642d449a7ae3473da0d1bb466b2a2947.jpg",
+    "descricao": "A humanidade encontra um misterioso monólito afetando a evolução. Anos depois, uma missão tripulada é enviada para descobrir sua origem, auxiliada pelo computador HAL 9000.",
+    "data_criacao": "1968",
+    "link": "https://streamspacemovies.com/2001odisseia",
+    "tags": [
+      "ficção científica",
+      "aventura",
+      "drama"
+    ]
+  },
+  {
+    "nome": "Sete Samurais",
+    "imagem": "https://th.bing.com/th/id/R.148b7192d016aba312788ab7d418149d?rik=7%2f10REiXcKxxEA&pid=ImgRaw&r=0",
+    "descricao": "Um grupo de camponeses contrata sete samurais para proteger sua aldeia de bandidos que roubam suas colheitas.",
+    "data_criacao": "1954",
+    "link": "https://streamkurosawa.com/setesamurais",
+    "tags": [
+      "ação",
+      "aventura",
+      "drama",
+      "história"
+    ]
+  },
+  {
+    "nome": "Psicose",
+    "imagem": "https://image.tmdb.org/t/p/original/lqTVfL68X937Gtd4rlgEmwiDDHI.jpg",
+    "descricao": "Uma secretária rouba dinheiro de seu empregador e se hospeda em um motel isolado administrado por um jovem tímido e dominado pela mãe.",
+    "data_criacao": "1960",
+    "link": "https://streamhitchcock.com/psicose",
+    "tags": [
+      "terror",
+      "suspense",
+      "drama"
+    ]
+  },
+  {
+    "nome": "A Viagem de Chihiro",
+    "imagem": "https://image.tmdb.org/t/p/original/7hCYk1neDmPDIrzMd0IkuWMHuny.jpg",
+    "descricao": "Uma menina de 10 anos se perde em um mundo espiritual, onde seus pais são transformados em porcos, e ela deve trabalhar em uma casa de banho para sobreviver.",
+    "data_criacao": "2001",
+    "link": "https://streamghibli.com/chihiro",
+    "tags": [
+      "animação",
+      "fantasia",
+      "aventura"
+    ]
+  },
+  {
+    "nome": "Lawrence da Arábia",
+    "imagem": "https://www.cafecomfilme.com.br/media/k2/items/cache/0937b63d234e2b38313f7530908b376c_XL.jpg?t=20191212_220108",
+    "descricao": "A épica história de T.E. Lawrence, o oficial britânico que uniu facções árabes durante a Primeira Guerra Mundial para lutar contra os turcos.",
+    "data_criacao": "1962",
+    "link": "https://streamepics.com/lawrencedaarabia",
+    "tags": [
+      "aventura",
+      "história",
+      "drama",
+      "ação"
+    ]
+  },
+  {
+    "nome": "A Lista de Schindler",
+    "imagem": "https://br.web.img3.acsta.net/r_1280_720/medias/nmedia/18/90/59/58/20103846.jpg",
+    "descricao": "Um empresário alemão salva mais de mil refugiados judeus do Holocausto, empregando-os em suas fábricas durante a Segunda Guerra Mundial.",
+    "data_criacao": "1993",
+    "link": "https://streamholocaustfilms.com/listadeschindler",
+    "tags": [
+      "drama",
+      "história",
+      "guerra"
+    ]
+  },
+  {
+    "nome": "Chinatown",
+    "imagem": "https://tse4.mm.bing.net/th/id/OIP.61MyH0sgprJLWtNjV69oVgHaJ9?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descricao": "Um detetive particular é contratado para investigar um caso de adultério, mas se envolve em uma rede de corrupção e segredos familiares em Los Angeles.",
+    "data_criacao": "1974",
+    "link": "https://streamnoir.com/chinatown",
+    "tags": [
+      "suspense",
+      "drama",
+      "mistério"
+    ]
+  },
+  {
+    "nome": "O Iluminado",
+    "imagem": "https://image.tmdb.org/t/p/original/wfuMmiVHROxveyP4aUUdCTsVC5C.jpg",
+    "descricao": "Um escritor aceita o emprego de zelador de inverno em um hotel isolado, onde forças sobrenaturais o levam à loucura, ameaçando sua família.",
+    "data_criacao": "1980",
+    "link": "https://streamkubrick.com/oiluminado",
+    "tags": [
+      "terror",
+      "suspense",
+      "drama"
+    ]
+  },
+  {
+    "nome": "Cantando na Chuva",
+    "imagem": "https://br.web.img2.acsta.net/pictures/15/01/29/17/41/066444.jpg",
+    "descricao": "Um ator de cinema mudo luta para fazer a transição para o cinema falado quando o som se torna popular, enquanto se apaixona por uma aspirante a atriz.",
+    "data_criacao": "1952",
+    "link": "https://streammusicais.com/cantandonachuva",
+    "tags": [
+      "comedia",
+      "romance",
+      "musical"
+    ]
+  },
+  {
+    "nome": "Laranja Mecânica",
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNGExMTY5YTAtNWRiOS00ZmVhLTliMjktMWExOTI0NjQ3NWYxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "descricao": "Na futurística Grã-Bretanha, um delinquente sociopata é submetido a uma técnica experimental de reabilitação aversiva.",
+    "data_criacao": "1971",
+    "link": "https://streamdistopia.com/laranjamecanica",
+    "tags": [
+      "ficção científica",
+      "drama",
+      "suspense"
+    ]
+  },
+  {
+    "nome": "E.T. O Extraterrestre",
+    "imagem": "https://tse3.mm.bing.net/th/id/OIP.tyI2loHkRjhDqVqMpV3bagHaLI?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descricao": "Um garoto solitário faz amizade com um alienígena abandonado na Terra e tenta ajudá-lo a voltar para casa, protegendo-o do governo.",
+    "data_criacao": "1982",
+    "link": "https://streamextraterrestrial.com/et",
+    "tags": [
+      "ficção científica",
+      "aventura",
+      "fantasia"
+    ]
+  },
+  {
+    "nome": "Fugindo do Inferno",
+    "imagem": "https://tse3.mm.bing.net/th/id/OIP.f_iBMwbX46ryIoNS6ZEzhwHaLG?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descricao": "Prisioneiros de guerra aliados planejam uma fuga maciça de um campo de concentração nazista durante a Segunda Guerra Mundial.",
+    "data_criacao": "1963",
+    "link": "https://streamguerra.com/fugindooinferno",
+    "tags": [
+      "ação",
+      "aventura",
+      "história"
+    ]
+  },
+  {
+    "nome": "Central do Brasil",
+    "imagem": "https://th.bing.com/th/id/R.0ad82a00b1a4d96b70ac0aeffd075a13?rik=evt%2bV3d1tT8fqA&pid=ImgRaw&r=0",
+    "descricao": "Uma amarga escritora de cartas na estação Central do Brasil no Rio de Janeiro ajuda um menino a encontrar o pai no interior do Nordeste.",
+    "data_criacao": "1998",
+    "link": "https://streambrasileiros.com/centraldobrasil",
+    "tags": [
+      "drama",
+      "aventura",
+      "nacional"
+    ]
+  },
+  {
+    "nome": "De Volta Para o Futuro",
+    "imagem": "https://br.web.img3.acsta.net/medias/nmedia/18/90/95/62/20122008.jpg",
+    "descricao": "Um adolescente é acidentalmente enviado 30 anos no passado em um DeLorean modificado e deve garantir que seus pais se apaixonem para garantir sua própria existência.",
+    "data_criacao": "1985",
+    "link": "https://streamviagemnotempo.com/devoltaparaofuturo",
+    "tags": [
+      "ficção científica",
+      "comedia",
+      "aventura"
+    ]
+  },
+  {
+    "nome": "O Silêncio dos Inocentes",
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.EBk2m9BGaTkKdjdDUMsJ1QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descricao": "Uma jovem agente do FBI precisa da ajuda de um brilhante, porém canibal, psiquiatra preso para capturar um serial killer.",
+    "data_criacao": "1991",
+    "link": "https://streamthrillers.com/osilenciodosinocentes",
+    "tags": [
+      "suspense",
+      "terror",
+      "drama"
+    ]
+  },
+  {
+    "nome": "O Grande Hotel Budapeste",
+    "imagem": "https://cdn.30nama.com/poster/3010878-b_30NAMA.jpg?1642159462",
+    "descricao": "As aventuras de um lendário concierge de um famoso hotel europeu e seu jovem protegido, em meio ao roubo de uma pintura renascentista de valor inestimável.",
+    "data_criacao": "2014",
+    "link": "https://streamwesanderson.com/grandehotelbudapeste",
+    "tags": [
+      "comedia",
+      "aventura",
+      "fantasia"
+    ]
+  },
+  {
+    "nome": "O Exorcista",
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.-Efg8TZcYqnzI4pwD0GgyQHaLH?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descricao": "Dois padres tentam exorcizar um demônio de uma menina de 12 anos em Washington D.C.",
+    "data_criacao": "1973",
+    "link": "https://streamterrorclassico.com/oexorcista",
+    "tags": [
+      "terror",
+      "suspense",
+      "horror"
+    ]
+  },
+  {
+    "nome": "Taxi Driver",
+    "imagem": "https://i.pinimg.com/736x/73/8b/fb/738bfbf389fd93e5df008827c63ddb40.jpg",
+    "descricao": "Um veterano da Guerra do Vietnã com insônia trabalha como motorista de táxi em Nova York, testemunhando a degradação da cidade e planejando atos violentos.",
+    "data_criacao": "1976",
+    "link": "https://streamscorsese.com/taxidriver",
+    "tags": [
+      "drama",
+      "suspense",
+      "psicológico"
+    ]
+  },
+  {
+    "nome": "Guerra nas Estrelas: Episódio IV - Uma Nova Esperança",
+    "imagem": "https://images.justwatch.com/poster/249957625/s718/guerra-nas-estrelas-episodio-iv-uma-nova-esperanca.%7Bformat%7D",
+    "descricao": "Um fazendeiro em um planeta deserto se junta a um Cavaleiro Jedi, um piloto fanfarrão e dois andróides para salvar a galáxia da Estrela da Morte.",
+    "data_criacao": "1977",
+    "link": "https://streamstarwars.com/umanovaesperanca",
+    "tags": [
+      "ficção científica",
+      "aventura",
+      "fantasia",
+      "ação"
+    ]
+  },
+  {
+    "nome": "12 Homens e Uma Sentença",
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.m_7uM5MqxTp_Pl-X74WWwAAAAA?w=300&h=423&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "descricao": "Doze jurados se reúnem em uma sala quente para decidir o destino de um adolescente acusado de assassinato, mas apenas um deles tem dúvidas razoáveis.",
+    "data_criacao": "1957",
+    "link": "https://streamcourtroom.com/12homens",
+    "tags": [
+      "drama",
+      "suspense",
+      "mistério"
+    ]
+  },
+  {
+    "nome": "Blade Runner: O Caçador de Andróides",
+    "imagem": "https://i.pinimg.com/originals/d4/76/d1/d476d18300d1a3ca9bdfb0034d619f41.jpg",
+    "descricao": "Em um futuro distópico, um ex-policial é forçado a caçar um grupo de andróides geneticamente modificados que se revoltaram.",
+    "data_criacao": "1982",
+    "link": "https://streamscifi.com/bladerunner",
+    "tags": [
+      "ficção científica",
+      "suspense",
+      "drama"
+    ]
+  },
+  {
+    "nome": "Era Uma Vez no Oeste",
+    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/era-uma-vez-no-oeste/8b862f58-8294-4b5e-8bd5-b3c432140f4c.webp",
+    "descricao": "Um misterioso pistoleiro com gaita se une a um notório bandido para proteger uma viúva de um assassino a sangue frio.",
+    "data_criacao": "1968",
+    "link": "https://streamspaghettiwestern.com/eraumaveznooeste",
+    "tags": [
+      "aventura",
+      "drama",
+      "ação"
+    ]
+  },
+  {
+    "nome": "Rashomon",
+    "imagem": "https://image.tmdb.org/t/p/original/ijWibsAU1iBcCD8tuIZfTmDzMVE.jpg",
+    "descricao": "Quatro pessoas oferecem versões drasticamente diferentes sobre o assassinato de um samurai e o estupro de sua esposa, levantando questões sobre a verdade subjetiva.",
+    "data_criacao": "1950",
+    "link": "https://streamkurosawa.com/rashomon",
+    "tags": [
+      "drama",
+      "suspense",
+      "mistério",
+      "história"
+    ]
+  }
+]
